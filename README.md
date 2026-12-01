@@ -1,0 +1,80 @@
+# Duacerbo
+
+A local-first notes app for people who think in Markdown. Your notes are ordinary `.md` files in a
+folder you choose. There is no account and no cloud service of our own, and nothing leaves your
+computer unless you ask it to.
+
+*Duacerbo* is Esperanto for "second brain" (*dua cerbo*).
+
+> **Public beta.** Duacerbo 0.12 is the first public build. It is careful with your files, but it
+> is new: keep an independent backup of your notes, and report anything odd.
+
+## What it does
+
+- **Writing:** a live-preview Markdown editor with tabs, a read-only note beside the one you're
+  editing, Read view, maths, diagrams, and a mind map of the open note.
+- **Linking:** `[[wikilinks]]` with autocomplete, backlinks and unlinked mentions, block
+  references (`[[Note#^id]]`), a graph view, tags and hover previews.
+- **Organising:** tasks with due dates and reminders, boards and property views with formulas and
+  relations, daily notes, favourites and a canvas for drawing.
+- **Finding:** fast word search, plus optional meaning-based search through a local AI model you
+  run yourself (for example Ollama).
+- **Private AI, if you want it:** improve, shorten or summarise selected text using a local model,
+  or a paid provider you choose. You review every suggestion before anything changes.
+- **Bringing notes in:** a checked copy of an Obsidian vault, and importers for Notion (Markdown &
+  CSV), Evernote, Google Keep, Bear, Roam, Logseq, Markdown folders, and Word files (the route
+  from OneNote).
+- **Keeping work safe:** every save is verified, unsaved work is kept as a protected draft, and
+  there's local history, recoverable trash, plain or encrypted snapshot backups, and a review
+  for copies that sync tools leave behind.
+- **Publishing:** turn selected notes into a static website in a folder, update it in place, and
+  commit and push it with your own Git sign-in.
+- **Plugins:** small sandboxed scripts with no network access and only the permissions you
+  approve.
+
+## Download
+
+Duacerbo 0.12.1 is available for **Linux x86_64** on the
+[releases page](https://github.com/bsalas77/duacerbo/releases):
+
+| Package | For |
+| --- | --- |
+| `Duacerbo_0.12.1_amd64.deb` | Ubuntu 24.04 or later, Debian 13 |
+| `Duacerbo-0.12.1-1.x86_64.rpm` | Fedora 44 |
+
+**Windows** comes later, once the installer is code-signed. **macOS** is not available yet.
+
+See [INSTALL.md](INSTALL.md) to verify and install the package.
+
+## Your data
+
+- Notes stay in your folder as plain Markdown. You can open them with any editor, and stop using
+  Duacerbo at any time.
+- Duacerbo has no telemetry, no advertising and no account. The [privacy page](PRIVACY.md) lists
+  every time it uses the network, and each one asks you first.
+- The app keeps its own records (history, drafts, trash) in a `.duacerbo` folder inside your
+  vault. If you sync your vault between devices, leave that folder out of the sync (see the
+  [user guide](docs/USER-GUIDE.md)).
+
+## Help
+
+- [User guide](docs/USER-GUIDE.md)
+- [Support](SUPPORT.md): questions and bug reports go to
+  [Issues](https://github.com/bsalas77/duacerbo/issues).
+- [Security](SECURITY.md): report vulnerabilities privately, not in a public issue.
+- [Release notes](RELEASE-NOTES.md)
+
+## Known limitations
+
+- Linux only for now. The packages are not signed; check them against the published SHA-256
+  checksums.
+- Updates are not checked automatically yet. Watch the releases page.
+- Importers were checked on public sample exports, not on whole real accounts. Keep your
+  original export.
+- Sync between devices works through your own sync tool (tested with Syncthing). Duacerbo has
+  no sync service of its own, and no mobile app yet.
+
+## Licence
+
+Duacerbo is licensed under the [Apache License 2.0](LICENSE). It includes open-source components
+under their own licences; see [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md).
