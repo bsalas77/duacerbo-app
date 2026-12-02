@@ -23,6 +23,7 @@ The first public build of Duacerbo, for Linux x86_64 (DEB and RPM).
 - Sandboxed plugins, with a built-in list of plugins made by the project.
 
 **Since the last private beta (0.12.0)**
+- A new icon: two overlapping circles, for the two minds in the name.
 - Code blocks inside list items no longer hide the tasks and mind-map branches that follow them.
 - The default import folder is named with your local date, not the UTC date.
 - In the search box, Enter opens the top result, and Down and Up move through the results.
