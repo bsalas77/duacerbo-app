@@ -1,5 +1,9 @@
 # Installing Duacerbo on Windows
 
+> **Downloadable now, not code-signed yet.** The installer works and was tested, but it doesn't
+> carry a Microsoft-trusted signature yet, so Windows warns before it runs. Step 2 shows how to
+> check it first. A signed installer will replace it once code signing is set up.
+
 Duacerbo 0.12.1 for Windows 10 and 11 (x64). It was tested on Windows 11, as an upgrade from the
 previous beta.
 

@@ -47,8 +47,8 @@ experimental build for macOS on Apple silicon.
 
 **Files**
 - `Duacerbo_0.12.1_amd64.deb`, `Duacerbo-0.12.1-1.x86_64.rpm`: the app for Linux.
-- `Duacerbo-Setup-0.12.1-unsigned.exe`: the app for Windows.
-- `Duacerbo_0.12.1_aarch64.dmg`: the app for macOS (experimental).
+- `Duacerbo-Setup-0.12.1-unsigned.exe`: the app for Windows (downloadable now, not code-signed yet).
+- `Duacerbo_0.12.1_aarch64.dmg`: the app for macOS (experimental, downloadable now, not signed yet).
 - `duacerbo-0.12.1.cdx.json`: software bill of materials (CycloneDX).
 - `SHA256SUMS`: checksums of all of the above; `SHA256SUMS.asc`: its signature.
 - `duacerbo-release-key.asc`: the public key that signed them.

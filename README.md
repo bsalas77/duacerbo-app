@@ -40,8 +40,8 @@ Duacerbo 0.12.1 is on the [releases page](https://github.com/bsalas77/duacerbo-a
 | --- | --- | --- |
 | `Duacerbo_0.12.1_amd64.deb` | Ubuntu 24.04 or later, Debian 13 (x86_64) | Tested |
 | `Duacerbo-0.12.1-1.x86_64.rpm` | Fedora 44 (x86_64) | Tested; the RPM is signed |
-| `Duacerbo-Setup-0.12.1-unsigned.exe` | Windows 10 and 11 (x64) | Tested; not code-signed, so Windows warns before it runs |
-| `Duacerbo_0.12.1_aarch64.dmg` | macOS on Apple silicon | **Experimental**: built and tested automatically, never run on a real Mac; not signed |
+| `Duacerbo-Setup-0.12.1-unsigned.exe` | Windows 10 and 11 (x64) | **Downloadable now, not code-signed yet.** Tested; Windows warns before it runs |
+| `Duacerbo_0.12.1_aarch64.dmg` | macOS on Apple silicon | **Experimental, downloadable now, not signed yet.** Built and tested automatically, never run on a real Mac; macOS warns before it runs |
 
 Every file is listed in `SHA256SUMS`, which is signed with the Duacerbo release key. To check
 and install, see [Linux](INSTALL.md), [Windows](INSTALL-WINDOWS.md) or

@@ -2,6 +2,9 @@
 
 `Duacerbo_0.12.1_aarch64.dmg` is for Macs with Apple silicon (M1 or later).
 
+> **Experimental, downloadable now, not signed yet.** It isn't signed or notarized by Apple, so
+> macOS blocks it until you allow it (step 2).
+
 **This build is experimental.** It was built on a GitHub-hosted Mac, where the full automated
 test suite passes, but it has **never been run on a real Mac**. Expect rough edges, and keep a
 copy of your notes. Reports in [Issues](https://github.com/bsalas77/duacerbo-app/issues) are
