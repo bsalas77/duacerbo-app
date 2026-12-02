@@ -1,14 +1,14 @@
 # Duacerbo for Linux — beta
 
-Duacerbo is a local-first Markdown application. This package is a private beta,
-not approval to replace the only copy of your notes. No account, Node,
+Duacerbo is a local-first Markdown application. This is a public beta: keep an
+independent copy of your notes rather than making Duacerbo their only home. No account, Node,
 terminal server, paid AI API, or separately installed plugin is needed to use
 the built-in editor, search, tasks, history, and snapshot backups.
 
 ## Install and open
 
-For a qualified Debian/Ubuntu build, open the `.deb` with your desktop's package
-installer if available. Otherwise run `sudo apt install ./Duacerbo_0.12.1_amd64.deb`
+On Ubuntu or Debian, open the `.deb` with your desktop's package installer if
+available. Otherwise run `sudo apt install ./Duacerbo_0.12.1_amd64.deb`
 in the directory containing the downloaded file. APT resolves GTK/WebKit system
 dependencies; the first installation can need Internet access and administrator
 permission. No private repository or hosted Duacerbo service is required.
@@ -18,10 +18,8 @@ Open **Duacerbo** from the application menu. Choose a user-owned folder outside
 of your existing Markdown workspace. Review starter files before copying them.
 Your ordinary Markdown files remain the authoritative data.
 
-For RPM builds, use the distribution package manager, for example
-`sudo dnf install ./<exact-downloaded-package>.rpm`. RPM runtime/distribution
-qualification is separate from successful package creation; consult the release
-record for the exact tested distributions and architecture.
+On Fedora, run `sudo dnf install ./Duacerbo-0.12.1-1.x86_64.rpm`. This release
+was tested on Ubuntu 24.04 and 26.04, Debian 13 and Fedora 44 (x86_64).
 
 ## Protect your work
 
@@ -285,15 +283,15 @@ provided by the package itself. Do not disable WebKit sandboxing or host securit
 to hide a launch problem. Report the package version, distribution/desktop and
 non-sensitive error details; do not include notes, credentials or vault contents.
 
-Apache-2.0 product license text is installed beside this guide. Third-party notice
-coverage/review remains a separate release gate. The project is currently private;
-public download, support and privacy URLs are not established by this beta.
+The Apache-2.0 licence text is installed beside this guide, and the third-party
+notices in `/usr/share/doc/duacerbo/third-party/`. Downloads, release notes, the
+privacy page and support are at https://github.com/bsalas77/duacerbo.
 
-## For beta testers
+## Helping test the beta
 
-Before installing, check the package against the `SHA256SUMS` file you were sent:
+Before installing, check the package against the `SHA256SUMS` file from the releases page:
 `sha256sum --ignore-missing -c SHA256SUMS`. The packages are not signed, so the
-checksum is the only way to confirm you have the build that was sent to you.
+checksum is the way to confirm you have the published build.
 
 Most useful to try:
 
@@ -306,7 +304,8 @@ Most useful to try:
 - Try your desktop (GNOME, KDE, others; X11 or Wayland), and any input method
   or screen reader you normally use.
 
-Send reports to whoever sent you the package. Include the distribution and
-version, the desktop and session type, what you did and what you expected.
-Note whether the window opened slowly, froze, or used a lot of CPU or memory.
-Never send note contents, credentials or vault files.
+Report problems in Issues: https://github.com/bsalas77/duacerbo/issues. Include the
+distribution and version, the desktop and session type, what you did and what you
+expected. Note whether the window opened slowly, froze, or used a lot of CPU or
+memory. Report security problems privately, as SECURITY.md on that page explains.
+Never post note contents, credentials or vault files.
