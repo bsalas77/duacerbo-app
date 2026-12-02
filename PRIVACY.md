@@ -2,7 +2,7 @@
 
 This page applies to Duacerbo 0.12.1 and later. Duacerbo is published by its maintainer on GitHub
 ([bsalas77](https://github.com/bsalas77)). Questions about this page go to
-[Issues](https://github.com/bsalas77/duacerbo/issues).
+[Issues](https://github.com/bsalas77/duacerbo-app/issues).
 
 **Duacerbo has no account, advertising, telemetry or cloud service of its own. We never receive
 your notes.**

@@ -35,7 +35,7 @@ computer unless you ask it to.
 ## Download
 
 Duacerbo 0.12.1 is available for **Linux x86_64** on the
-[releases page](https://github.com/bsalas77/duacerbo/releases):
+[releases page](https://github.com/bsalas77/duacerbo-app/releases):
 
 | Package | For |
 | --- | --- |
@@ -60,7 +60,7 @@ See [INSTALL.md](INSTALL.md) to verify and install the package.
 
 - [User guide](docs/USER-GUIDE.md)
 - [Support](SUPPORT.md): questions and bug reports go to
-  [Issues](https://github.com/bsalas77/duacerbo/issues).
+  [Issues](https://github.com/bsalas77/duacerbo-app/issues).
 - [Security](SECURITY.md): report vulnerabilities privately, not in a public issue.
 - [Release notes](RELEASE-NOTES.md)
 

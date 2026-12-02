@@ -4,7 +4,7 @@ Duacerbo is beta software. Keep an independent backup of your notes.
 
 ## Getting help
 
-Ask questions and report bugs in [Issues](https://github.com/bsalas77/duacerbo/issues). For
+Ask questions and report bugs in [Issues](https://github.com/bsalas77/duacerbo-app/issues). For
 security problems, see [SECURITY.md](SECURITY.md) instead.
 
 ## If something goes wrong

@@ -285,7 +285,7 @@ non-sensitive error details; do not include notes, credentials or vault contents
 
 The Apache-2.0 licence text is installed beside this guide, and the third-party
 notices in `/usr/share/doc/duacerbo/third-party/`. Downloads, release notes, the
-privacy page and support are at https://github.com/bsalas77/duacerbo.
+privacy page and support are at https://github.com/bsalas77/duacerbo-app.
 
 ## Helping test the beta
 
@@ -304,7 +304,7 @@ Most useful to try:
 - Try your desktop (GNOME, KDE, others; X11 or Wayland), and any input method
   or screen reader you normally use.
 
-Report problems in Issues: https://github.com/bsalas77/duacerbo/issues. Include the
+Report problems in Issues: https://github.com/bsalas77/duacerbo-app/issues. Include the
 distribution and version, the desktop and session type, what you did and what you
 expected. Note whether the window opened slowly, froze, or used a lot of CPU or
 memory. Report security problems privately, as SECURITY.md on that page explains.

@@ -5,7 +5,7 @@ Fedora 44.
 
 ## 1. Download
 
-From the [releases page](https://github.com/bsalas77/duacerbo/releases), download into one folder:
+From the [releases page](https://github.com/bsalas77/duacerbo-app/releases), download into one folder:
 - the package for your system: `Duacerbo_0.12.1_amd64.deb` (Ubuntu, Debian) or
   `Duacerbo-0.12.1-1.x86_64.rpm` (Fedora);
 - `SHA256SUMS`.
