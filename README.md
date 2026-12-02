@@ -34,17 +34,18 @@ computer unless you ask it to.
 
 ## Download
 
-Duacerbo 0.12.1 is available for **Linux x86_64** on the
-[releases page](https://github.com/bsalas77/duacerbo-app/releases):
+Duacerbo 0.12.1 is on the [releases page](https://github.com/bsalas77/duacerbo-app/releases):
 
-| Package | For |
-| --- | --- |
-| `Duacerbo_0.12.1_amd64.deb` | Ubuntu 24.04 or later, Debian 13 |
-| `Duacerbo-0.12.1-1.x86_64.rpm` | Fedora 44 |
+| File | For | Status |
+| --- | --- | --- |
+| `Duacerbo_0.12.1_amd64.deb` | Ubuntu 24.04 or later, Debian 13 (x86_64) | Tested |
+| `Duacerbo-0.12.1-1.x86_64.rpm` | Fedora 44 (x86_64) | Tested; the RPM is signed |
+| `Duacerbo-Setup-0.12.1-unsigned.exe` | Windows 10 and 11 (x64) | Tested; not code-signed, so Windows warns before it runs |
+| `Duacerbo_0.12.1_aarch64.dmg` | macOS on Apple silicon | **Experimental**: built and tested automatically, never run on a real Mac; not signed |
 
-**Windows** comes later, once the installer is code-signed. **macOS** is not available yet.
-
-See [INSTALL.md](INSTALL.md) to verify and install the package.
+Every file is listed in `SHA256SUMS`, which is signed with the Duacerbo release key. To check
+and install, see [Linux](INSTALL.md), [Windows](INSTALL-WINDOWS.md) or
+[macOS](INSTALL-MACOS.md).
 
 ## Your data
 
@@ -66,8 +67,9 @@ See [INSTALL.md](INSTALL.md) to verify and install the package.
 
 ## Known limitations
 
-- Linux only for now. The packages are not signed; check them against the published SHA-256
-  checksums.
+- The Windows installer and the macOS disk image are not code-signed: Windows and macOS warn
+  before they run. Check them against the signed `SHA256SUMS` first. The macOS build has never
+  been run on a real Mac.
 - Updates are not checked automatically yet. Watch the releases page.
 - Importers were checked on public sample exports, not on whole real accounts. Keep your
   original export.

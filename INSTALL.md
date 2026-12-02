@@ -8,18 +8,45 @@ Fedora 44.
 From the [releases page](https://github.com/bsalas77/duacerbo-app/releases), download into one folder:
 - the package for your system: `Duacerbo_0.12.1_amd64.deb` (Ubuntu, Debian) or
   `Duacerbo-0.12.1-1.x86_64.rpm` (Fedora);
-- `SHA256SUMS`.
+- `SHA256SUMS` and `SHA256SUMS.asc`;
+- `duacerbo-release-key.asc`, the public signing key.
 
 ## 2. Check the download
 
-In that folder:
+Releases are signed with the Duacerbo release key:
+
+```text
+5CBA 3FEC EFA2 6E9A 7E86  5178 863D 8500 57B4 088A
+```
+
+In that folder, import the key and check that the fingerprint it prints matches the one above:
 
 ```sh
+gpg --import duacerbo-release-key.asc
+gpg --fingerprint "Duacerbo Release Signing Key"
+```
+
+Then check the signature on the checksum list, and the checksum of your package:
+
+```sh
+gpg --verify SHA256SUMS.asc SHA256SUMS
 sha256sum --check --ignore-missing SHA256SUMS
 ```
 
-The line for your package must end in `OK`. If it says `FAILED`, delete the file and download it
-again. Don't install a package that fails this check.
+`gpg` must say `Good signature from "Duacerbo Release Signing Key"`. It may also warn that the key
+"is not certified with a trusted signature"; that only means you haven't signed the key
+yourself, and the fingerprint check above covers it. The line for your package must end in `OK`.
+If either check fails, delete the files and download them again. Don't install a package that
+fails.
+
+**Fedora:** the RPM itself is signed too. To check it with `rpm`:
+
+```sh
+sudo rpm --import duacerbo-release-key.asc
+rpm --checksig Duacerbo-0.12.1-1.x86_64.rpm
+```
+
+It must print `digests signatures OK`.
 
 ## 3. Install
 
