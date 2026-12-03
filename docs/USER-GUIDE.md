@@ -65,6 +65,74 @@ dialog appears for something you didn't start, choose Don't allow.
 - Deleting older backups is asked every time.
 - Pushing a published site with Git is asked every time, naming the remote and branch.
 
+## Create a document
+
+**New document** at the top of the sidebar (or Ctrl+N, or "New document…" in the command
+palette, Ctrl+K) opens a short form:
+
+- **Title** becomes the file name and the heading. Characters Windows or links can't use
+  (`\ / : * ? " < > | # ^ [ ]`) are refused with the reason.
+- **Folder** is `Documents` at first; the last folder you used is remembered. Pick any folder in
+  the vault, or type a new one.
+- **Template:** Blank, Meeting notes, Project plan, Report, Memo, How-to guide, Decision record
+  or Status update. Notes you keep in the vault's `Templates` folder are offered too.
+
+The form shows where the document will be saved. A taken title gets a number ("Plan 2"), so an
+existing file is never replaced. The new document opens ready to type where the writing starts.
+
+**Daily note** (Ctrl+Alt+D) still opens today's note.
+
+To give a document to someone who uses Word, choose **Export .docx** next to Save (or "Export as
+Word document (.docx)" in the palette). The `.docx` is saved next to the note, with a number if
+that name is taken, and includes changes you haven't saved yet. Headings, paragraph styles,
+bold, italic, underline, strikethrough, highlight, text colour and size, lists, task lists,
+tables, quotes, callouts, code and web links come across. Pictures aren't embedded yet: their
+names appear instead. Links between notes become plain text.
+
+## Format text and change text size
+
+The bar above the editor works like a word processor's. Select text, then pick a format; pick
+it again to remove it. It works the same in every note, daily notes included.
+
+| Control | Shortcut | Saved in the note as |
+| --- | --- | --- |
+| Paragraph style: Normal text, Heading 1-3 | | `#`, `##`, `###` at the start of the line |
+| B (bold) | Ctrl+B | `**text**` |
+| I (italic) | Ctrl+I | `*text*` |
+| U (underline) | Ctrl+U | `<u>text</u>` |
+| S (strikethrough) | Ctrl+Shift+X | `~~text~~` |
+| ab (highlight) | Ctrl+Shift+H | `==text==` |
+| A (text colour): red, orange, green, blue, purple, gray, or No colour | | `<span class="dc-color-red">text</span>` |
+| Font size of the selected text, in points as in Word: 8, 9, 10, 11, 12, 14, 16, 18, 20, 22, 24, 26, 28, 36, 48, 72 | Ctrl+Shift+> (bigger), Ctrl+Shift+< (smaller) | `<span class="dc-size-16">text</span>` |
+
+**Right-click** selected text (or press the Menu key, or Shift+F10) for the same choices in a
+menu: Cut, Copy, Paste, the formats above, and Font size, Text colour and Paragraph submenus.
+Use the arrow keys to move through it, Right to open a submenu, Enter to choose and Escape to
+close. Shift+right-click opens the system menu instead, for spelling suggestions. If Paste is
+refused by the system, press Ctrl+V.
+
+12 is the size of normal text, so choosing 12 takes a size away. The size box is blank inside a
+heading, where the heading sets the size; a size chosen there still applies. Sizes grow and shrink
+with the text size for the whole app (below). Words sized Small, Large, Larger or Huge in an
+earlier test build still show, and take a number when you change them.
+
+Notes stay plain Markdown, so other apps (Obsidian included) still open them. Bold, italic,
+strikethrough, highlight and headings look the same there; underline, colour and size show
+in apps that display HTML in Markdown, and as the tags themselves elsewhere. The colours are a
+fixed palette that stays readable on light and dark themes, and on published sites. Read view
+and published sites show only these exact tags. Any other HTML in a note is shown as text and
+never run.
+
+Read view shows the finished note, so the bar is hidden there. Choose Edit (Ctrl+1) to change
+text.
+
+**Text size for the whole app** (as opposed to the size of selected text) changes the editor,
+Read view and the rest of Duacerbo together: A− and A+ at the
+right of the bar, Ctrl+= (larger), Ctrl+- (smaller) and Ctrl+0 (default), or Settings & safety →
+Workspace settings → "Text size (whole app)". Sizes run from 80% to 150%; the default is 90%. The
+size is kept in Duacerbo's own settings on this computer, not in your notes. "Editor font size"
+under the same settings still sets the editor's own type before the text size applies.
+
 ## Import and AI capabilities
 
 Import/capture previews require review before writing. PDF import extracts the
@@ -186,6 +254,19 @@ explicit opt-ins. AI edits require review; the MCP adapter is read-only.
   Ctrl+S saves; PNG (Ctrl+E) or SVG (Ctrl+Shift+E) saves an image beside the diagram that you can embed in a
   note with `![[...]]`. Diagrams are standard .canvas files and open in Obsidian; pen strokes
   are kept in an extra field other apps may ignore.
+- **More shapes and styles:** the "More shapes" button next to the text tool adds a circle,
+  triangle, hexagon, parallelogram, cylinder (database), document and predefined process.
+  Select a shape to set a solid, dashed or dotted border; select an arrow to set its line
+  (solid, dashed, dotted), route (curved, straight, elbow) and arrowheads. The last colour
+  swatch picks any colour. Shift while resizing keeps a shape's proportions.
+- **Mind maps:** Canvas → "New mind map", or "Mind map" in the diagram editor with a shape
+  selected as the centre. Tab adds a child, Enter a sibling, F2 edits, the arrow keys move
+  between topics, Ctrl+. collapses or expands a branch (a collapsed topic shows "+N"),
+  Delete removes a branch. Drag a topic onto another to move it there. The map lays itself
+  out on both sides or on the right only. F6 moves between the canvas and the toolbar. In a
+  note's Mind map view, "Open as editable mind map" makes a mind-map canvas from its
+  headings and lists without changing the note. Mind maps are ordinary .canvas files:
+  Obsidian shows the same topics and branches.
 - **Themes:** Settings & safety → Workspace settings → Visual theme. Midnight and Paper
   are the defaults; community palettes (Catppuccin, Rosé Pine, Nord, Tokyo Night,
   Dracula, Gruvbox, Solarized) are included. The editor font can be sans, serif or

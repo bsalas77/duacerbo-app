@@ -13,10 +13,13 @@ computer unless you ask it to.
 
 - **Writing:** a live-preview Markdown editor with tabs, a read-only note beside the one you're
   editing, Read view, maths, diagrams, and a mind map of the open note.
+- **Documents:** start a document from a template (meeting notes, report, memo, project plan and
+  more), format it with a word-processor bar (styles, colours, font sizes), and export it to
+  Word (.docx).
 - **Linking:** `[[wikilinks]]` with autocomplete, backlinks and unlinked mentions, block
   references (`[[Note#^id]]`), a graph view, tags and hover previews.
 - **Organising:** tasks with due dates and reminders, boards and property views with formulas and
-  relations, daily notes, favourites and a canvas for drawing.
+  relations, daily notes, favourites, and a canvas for drawing and mind maps.
 - **Finding:** fast word search, plus optional meaning-based search through a local AI model you
   run yourself (for example Ollama).
 - **Private AI, if you want it:** improve, shorten or summarise selected text using a local model,

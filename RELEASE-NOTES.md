@@ -8,6 +8,8 @@ experimental build for macOS on Apple silicon.
 **Highlights**
 - A live-preview Markdown editor with tabs, Read view, a note beside the one you're editing,
   maths, diagrams and a mind map.
+- New documents from templates (meeting notes, report, memo, project plan and more), a
+  word-processor formatting bar, and export to Word (.docx).
 - Wikilinks, backlinks, block references, a graph view, tags and hover previews.
 - Tasks with due dates and reminders, boards and property views with formulas and relations,
   daily notes and a canvas.
@@ -24,7 +26,19 @@ experimental build for macOS on Apple silicon.
 - Sandboxed plugins, with a built-in list of plugins made by the project.
 
 **Since the last private beta (0.12.0)**
-- A new icon: two overlapping circles, you and your second brain.
+- **New document** (also Ctrl+N) replaces the sidebar's "Notes" entry. Pick a title, a folder and
+  one of eight templates, or one of your own from the vault's `Templates` folder. An existing file
+  is never replaced. "Daily note" stays.
+- **Export as Word (.docx)**, next to Save: headings, formatting, lists, tables, quotes, code and
+  web links come across. Pictures aren't embedded yet; their names appear instead.
+- **Formatting like a word processor:** paragraph styles, bold, italic, underline,
+  strikethrough, highlight, six text colours and font sizes in points (8 to 72), from the bar
+  above the editor or a right-click menu. It's still plain Markdown underneath.
+- **Text size for the whole app**, 80% to 150% (Ctrl+= and Ctrl+-), smaller by default than before.
+- **Canvas:** mind maps you can edit with the keyboard, seven more shapes, and dashed or dotted
+  borders and arrows. Graph and Canvas in the sidebar now open only their own view.
+- A new icon: two overlapping circles, you and your second brain. The Windows installer uses it
+  too, and an upgrade shows it on the desktop and Start menu at once.
 - Code blocks inside list items no longer hide the tasks and mind-map branches that follow them.
 - The default import folder is named with your local date, not the UTC date.
 - In the search box, Enter opens the top result, and Down and Up move through the results.
