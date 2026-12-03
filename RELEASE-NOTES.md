@@ -33,7 +33,8 @@ experimental build for macOS on Apple silicon.
   web links come across. Pictures aren't embedded yet; their names appear instead.
 - **Formatting like a word processor:** paragraph styles, bold, italic, underline,
   strikethrough, highlight, six text colours and font sizes in points (8 to 72), from the bar
-  above the editor or a right-click menu. It's still plain Markdown underneath.
+  above the editor or a right-click menu. You see formatted text, never the tags behind it, and
+  it's still plain Markdown underneath.
 - **Text size for the whole app**, 80% to 150% (Ctrl+= and Ctrl+-), smaller by default than before.
 - **Canvas:** mind maps you can edit with the keyboard, seven more shapes, and dashed or dotted
   borders and arrows. Graph and Canvas in the sidebar now open only their own view.

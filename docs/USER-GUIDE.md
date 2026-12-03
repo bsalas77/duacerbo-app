@@ -123,6 +123,12 @@ fixed palette that stays readable on light and dark themes, and on published sit
 and published sites show only these exact tags. Any other HTML in a note is shown as text and
 never run.
 
+In the editor you never see these tags, not even on the line you are typing in: only the
+underlined, coloured or sized text, as in a word processor. The cursor steps over them, text
+typed at the end of a formatted word takes its formatting, and deleting next to formatted text
+never leaves half a tag behind. Markdown marks such as `#` before a heading and `**` around bold
+still show on the line you are editing, so you can change them.
+
 Read view shows the finished note, so the bar is hidden there. Choose Edit (Ctrl+1) to change
 text.
 
