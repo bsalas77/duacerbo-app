@@ -19,12 +19,16 @@ Please allow reasonable time for a fix before disclosing publicly.
 
 In scope: the Duacerbo app and its packages published here, including:
 - the import converters;
-- the plugin sandbox;
+- the plugin sandbox and plugin directories;
 - the read-only MCP adapter;
-- the web clipper.
+- the web clipper;
+- the web app (`duacerbo serve` and the Docker image), including its sign-in;
+- sync with your own Duacerbo server, and its encryption;
+- live editing.
 
-Out of scope: problems in your operating system, its web component (WebKitGTK), sync tools, AI
-services you connect, or websites you capture.
+Out of scope: problems in your operating system, its web component (WebView2, WebKitGTK or
+WKWebView), the Debian packages in the Docker image (report those to Debian), other sync tools,
+AI services you connect, reverse proxies, or websites you capture.
 
 ## What Duacerbo does to protect you
 
@@ -35,6 +39,13 @@ services you connect, or websites you capture.
 - Imported and captured content is shown as text. Scripts and raw HTML in notes are never run.
 - Saves are verified after writing, and files are opened in a way that a link swapped in by
   another program can't redirect.
+- Sync is end-to-end encrypted: your server stores your files but can't read them or their
+  names.
+- The web app needs a password for every page, limits wrong passwords per address, protects
+  every request against cross-site forgery, and reaches no folder but the vault and its data
+  folder. [INSTALL-DOCKER.md](INSTALL-DOCKER.md) has the details.
+- Each release's checksums are signed with the release key, and the Docker images with the
+  project's cosign key.
 
 ## Supported versions
 

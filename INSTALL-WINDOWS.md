@@ -1,11 +1,11 @@
 # Installing Duacerbo on Windows
 
 > **Downloadable now, not code-signed yet.** The installer works and was tested, but it doesn't
-> carry a Microsoft-trusted signature yet, so Windows warns before it runs. Step 2 shows how to
-> check it first. A signed installer will replace it once code signing is set up.
+> carry a Microsoft-trusted signature yet, so Windows and your antivirus may warn about it until
+> it is. Signing is coming soon. Step 2 shows how to check the installer first.
 
-Duacerbo 0.12.1 for Windows 10 and 11 (x64). It was tested on Windows 11, as an upgrade from the
-previous beta.
+Duacerbo 0.12.1 for Windows 10 and 11 (x64). It was tested on Windows 11, as a fresh install on a
+clean computer with no internet connection, and as an upgrade from the previous beta.
 
 ## 1. Download
 
@@ -27,20 +27,24 @@ Select-String Duacerbo-Setup SHA256SUMS
 ```
 
 The two hashes must match (PowerShell prints the first in capitals). If they don't, delete the
-file and download it again.
+installer, don't run it, and download it again.
 
 To check that `SHA256SUMS` itself came from the project, use `gpg` (for example from Gpg4win)
 and follow step 2 of [INSTALL.md](INSTALL.md).
 
 ## 3. Install
 
-Run `Duacerbo-Setup-0.12.1-unsigned.exe`. The installer is **not code-signed**, so Windows
-SmartScreen may say "Windows protected your PC". Only after the check above, choose **More info**,
-then **Run anyway**.
+Run `Duacerbo-Setup-0.12.1-unsigned.exe`. Because it isn't code-signed yet:
+
+- **Windows SmartScreen** may say "Windows protected your PC". Only after the check above,
+  choose **More info**, then **Run anyway**.
+- **Your antivirus** may scan or hold the new installer for a short while, or ask whether to
+  allow it. That happens to new, unsigned programs. Keep your antivirus turned on; if it
+  blocks the installer, check the hash again before allowing it.
 
 Duacerbo installs for your Windows account only and needs no administrator rights. It adds a
-Start menu entry, and its last page offers a desktop shortcut. A newer installer upgrades an older one in place; your
-notes and settings are kept.
+Start menu entry, and its last page offers a desktop shortcut. A newer installer upgrades an
+older one in place; your notes and settings are kept.
 
 ## 4. Start
 
