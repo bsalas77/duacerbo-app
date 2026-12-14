@@ -1,0 +1,42 @@
+# Duacerbo in a web browser, from the released image. See INSTALL-DOCKER.md.
+#   docker load -i duacerbo-0.12.1-amd64.tar      (arm64 computers: the -arm64 file)
+#   mkdir -p notes && docker compose up -d
+#   docker compose logs duacerbo        (the first start shows a password, once)
+# then open http://localhost:8080 on this computer.
+services:
+  duacerbo:
+    # arm64 computers: DUACERBO_IMAGE=duacerbo:0.12.1-arm64 docker compose up -d
+    image: "${DUACERBO_IMAGE:-duacerbo:0.12.1-amd64}"
+    pull_policy: never
+    # The notes folder below must be writable by this user. To use your own user instead:
+    #   DUACERBO_USER="$(id -u):$(id -g)" docker compose up -d
+    user: "${DUACERBO_USER:-10001:10001}"
+    ports:
+      # This computer only. Other computers: put an HTTPS reverse proxy in front.
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./notes:/vault
+      - duacerbo-data:/data
+    # Optional: your own password instead of the generated one, and the sync passphrase so the
+    # web app's vault syncs with your computers.
+    # environment:
+    #   DUACERBO_PASSWORD_FILE: /run/secrets/duacerbo_password
+    #   DUACERBO_SYNC_PASSPHRASE_FILE: /run/secrets/duacerbo_sync
+    # secrets: [duacerbo_password, duacerbo_sync]
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    restart: unless-stopped
+
+volumes:
+  duacerbo-data:
+
+# secrets:
+#   duacerbo_password:
+#     file: ./password.txt
+#   duacerbo_sync:
+#     file: ./sync-passphrase.txt

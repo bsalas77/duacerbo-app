@@ -30,6 +30,14 @@ computer unless you ask it to.
 - **Keeping work safe:** every save is verified, unsaved work is kept as a protected draft, and
   there's local history, recoverable trash, plain or encrypted snapshot backups, and a review
   for copies that sync tools leave behind.
+- **Pages for each kind of work:** Documents, Daily note, Tasks, Calendar (with reminders from your
+  Outlook or Google calendar), Tables and Sheets (with CSV import), Diagrams and Mind maps, from
+  the left bar.
+- **Working together and across computers:** comments on notes; live editing with people on
+  your network, encrypted end to end; and sync between your computers through your own Duacerbo
+  server, encrypted end to end, or through a sync tool you already use.
+- **In a web browser:** run Duacerbo on your own server or Raspberry Pi with Docker, and use
+  it from a browser, with a password and HTTPS.
 - **Publishing:** turn selected notes into a static website in a folder, update it in place, and
   commit and push it with your own Git sign-in.
 - **Plugins:** small sandboxed scripts with no network access and only the permissions you
@@ -45,10 +53,11 @@ Duacerbo 0.12.1 is on the [releases page](https://github.com/bsalas77/duacerbo-a
 | `Duacerbo-0.12.1-1.x86_64.rpm` | Fedora 44 (x86_64) | Tested; the RPM is signed |
 | `Duacerbo-Setup-0.12.1-unsigned.exe` | Windows 10 and 11 (x64) | **Downloadable now, not code-signed yet.** Tested; Windows warns before it runs |
 | `Duacerbo_0.12.1_aarch64.dmg` | macOS on Apple silicon | **Experimental, downloadable now, not signed yet.** Built and tested automatically, never run on a real Mac; macOS warns before it runs |
+| `duacerbo-0.12.1-amd64.tar`, `duacerbo-0.12.1-arm64.tar` | Docker on Linux, Windows or macOS (amd64 or arm64, such as a Raspberry Pi 4 or 5) | Tested; the web app and sync server. Signed with cosign |
 
-Every file is listed in `SHA256SUMS`, which is signed with the Duacerbo release key. To check
-and install, see [Linux](INSTALL.md), [Windows](INSTALL-WINDOWS.md) or
-[macOS](INSTALL-MACOS.md).
+Every app file is listed in `SHA256SUMS`, and every Docker file in `SHA256SUMS-docker`; both
+are signed with the Duacerbo release key. To check and install, see [Linux](INSTALL.md),
+[Windows](INSTALL-WINDOWS.md), [macOS](INSTALL-MACOS.md) or [Docker](INSTALL-DOCKER.md).
 
 ## Your data
 
@@ -67,6 +76,7 @@ and install, see [Linux](INSTALL.md), [Windows](INSTALL-WINDOWS.md) or
   [Issues](https://github.com/bsalas77/duacerbo-app/issues).
 - [Security](SECURITY.md): report vulnerabilities privately, not in a public issue.
 - [Release notes](RELEASE-NOTES.md)
+- [What's next, and how to send feedback](ROADMAP.md)
 
 ## Known limitations
 
@@ -76,8 +86,8 @@ and install, see [Linux](INSTALL.md), [Windows](INSTALL-WINDOWS.md) or
 - Updates are not checked automatically yet. Watch the releases page.
 - Importers were checked on public sample exports, not on whole real accounts. Keep your
   original export.
-- Sync between devices works through your own sync tool (tested with Syncthing). Duacerbo has
-  no sync service of its own, and no mobile app yet.
+- Sync between computers works through your own Duacerbo server or your own sync tool (tested
+  with Syncthing). There is no Duacerbo sync service run by us, and no mobile app yet.
 
 ## Licence
 

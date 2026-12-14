@@ -20,11 +20,33 @@ The app connects to the network only in these cases, and each one asks you first
   that provider under its terms. Duacerbo doesn't save the API key.
 - **Publishing with Git, if you use it:** after you confirm, your own `git` pushes the site
   folder to the remote you set up, with your own sign-in. Duacerbo never sees or stores it.
+- **Calendars, if you add one:** after you allow the host once, the app downloads the calendar
+  address you pasted when it starts and every 30 minutes while it runs (15, 60, or only when
+  you choose Refresh now), never while it is closed. That service sees your IP address. The
+  address is kept in the app's data folder, never in your vault.
+- **Plugin directories, if you add one:** after you allow the server once, the app downloads
+  that directory's signed list when you add or refresh it, and a plugin package when you install
+  or update one. That server sees your IP address.
+- **Live editing, if you share or join:** after you allow it each time, the app connects
+  directly to the other people's computers on your network, encrypted with the secret in the
+  invite. Nothing goes through a server, ours or anyone else's.
+- **Sync with your own Duacerbo server, if you set it up:** the app sends your vault's files to
+  the server address you entered, encrypted on your computer with your sync passphrase before
+  they leave it, when you press Sync now or every 5 minutes if you choose that. The server is
+  yours; we never see it or your notes.
 - **Links you open:** handed to your browser after you confirm.
 - **Update checks:** not used in this version; none are made.
 
-The system web component that draws the window (WebKitGTK on Linux) comes from your operating
-system and has its own policies.
+The system web component that draws the window (WebView2 on Windows, WebKitGTK on Linux,
+WKWebView on macOS) comes from your operating system and has its own policies.
+
+## The web app (Docker or `duacerbo serve`)
+
+If you run Duacerbo as a web app, the server is yours: it runs where you put it, and your notes
+are plain files in the folder you mount, as on the desktop. It stores only a hash of your
+password, and sign-in sessions that end after 12 hours without use. It opens no connections of
+its own: your browser and your computers connect to it. Capture, AI, calendars, plugin
+directories and live editing are not available in the web app.
 
 ## What is kept on your computer
 
@@ -41,8 +63,8 @@ Removing the app doesn't remove any of these.
 
 ## Things you connect yourself
 
-- A vault in a synced folder is sent to that sync service. We recommend leaving `.duacerbo` out
-  of the sync.
+- A vault in a synced folder is sent to that sync service. We recommend leaving most of
+  `.duacerbo` out of the sync (the [user guide](docs/USER-GUIDE.md) says which parts).
 - A program you connect through the read-only MCP adapter can read the vault, and may send its
   contents elsewhere.
 - Plugins run without network access and only with the permissions you approve.

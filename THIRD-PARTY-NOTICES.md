@@ -75,6 +75,20 @@ KaTeX_Script, KaTeX_Size1-4 and KaTeX_Typewriter, and are licensed under the SIL
 License, Version 1.1. The licence text ships next to them as `vendor/fonts/OFL.txt`. The
 build checks that every shipped font's own licence field names the OFL 1.1.
 
+## Diagrams (Mermaid)
+
+Mermaid diagrams are drawn by Mermaid 12.4.1 (https://mermaid.js.org), MIT licence, copyright
+2014-2022 Knut Sveidqvist. Its published single-file build ships unmodified as
+`app/public/vendor/mermaid.min.js`. The build bundles 83 npm packages; each package's own
+licence text is reproduced in `app/public/vendor/mermaid-licenses.txt`, which ships inside the
+app, and each is listed with its hash in the SBOM. They are under MIT, ISC, BSD-3-Clause,
+Apache-2.0 and the Unlicense, except:
+
+- DOMPurify, offered under MPL-2.0 or Apache-2.0: Duacerbo uses it under Apache-2.0.
+- elkjs (the ELK layout engine), offered under EPL-2.0 or GPL-3.0-or-later: Duacerbo uses it
+  under EPL-2.0. It ships unmodified, in object form inside `mermaid.min.js`; its source code is
+  available from https://github.com/kieler/elkjs and as the npm package elkjs 0.12.2.
+
 ## Rust standard library
 
 The application binary includes the Rust standard library, available under the MIT licence
