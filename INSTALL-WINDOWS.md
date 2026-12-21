@@ -4,14 +4,14 @@
 > carry a Microsoft-trusted signature yet, so Windows and your antivirus may warn about it until
 > it is. Signing is coming soon. Step 2 shows how to check the installer first.
 
-Duacerbo 0.12.1 for Windows 10 and 11 (x64). It was tested on Windows 11, as a fresh install on a
+Duacerbo 0.13.0 for Windows 10 and 11 (x64). It was tested on Windows 11, as a fresh install on a
 clean computer with no internet connection, and as an upgrade from the previous beta.
 
 ## 1. Download
 
 From the [releases page](https://github.com/bsalas77/duacerbo-app/releases), download into one
 folder:
-- `Duacerbo-Setup-0.12.1-unsigned.exe`;
+- `Duacerbo-Setup-0.13.0-unsigned.exe`;
 - `SHA256SUMS`, `SHA256SUMS.asc` and `duacerbo-release-key.asc`.
 
 The installer is about 300 MB because it includes Microsoft's WebView2 runtime, so it installs
@@ -22,7 +22,7 @@ without an internet connection.
 In PowerShell, in that folder:
 
 ```powershell
-(Get-FileHash .\Duacerbo-Setup-0.12.1-unsigned.exe).Hash
+(Get-FileHash .\Duacerbo-Setup-0.13.0-unsigned.exe).Hash
 Select-String Duacerbo-Setup SHA256SUMS
 ```
 
@@ -34,7 +34,7 @@ and follow step 2 of [INSTALL.md](INSTALL.md).
 
 ## 3. Install
 
-Run `Duacerbo-Setup-0.12.1-unsigned.exe`. Because it isn't code-signed yet:
+Run `Duacerbo-Setup-0.13.0-unsigned.exe`. Because it isn't code-signed yet:
 
 - **Windows SmartScreen** may say "Windows protected your PC". Only after the check above,
   choose **More info**, then **Run anyway**.

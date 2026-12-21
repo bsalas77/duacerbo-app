@@ -34,6 +34,11 @@ The app connects to the network only in these cases, and each one asks you first
   the server address you entered, encrypted on your computer with your sync passphrase before
   they leave it, when you press Sync now or every 5 minutes if you choose that. The server is
   yours; we never see it or your notes.
+- **Sync on your home network, if you set it up:** the computer you make the hub accepts
+  connections on your local network (TCP port 47731) and answers other Duacerbo computers
+  looking for it there (UDP port 47732). Only computers you paired with an invite can sync, and
+  every connection is encrypted. Your other computers connect only to the hub. Nothing goes to
+  the internet or through a server.
 - **Links you open:** handed to your browser after you confirm.
 - **Update checks:** not used in this version; none are made.
 
@@ -56,6 +61,10 @@ directories and live editing are not available in the web app.
   meaning index, vectors and short snippets of your notes.
 - **In the app's settings:** folders you allowed, recent notes, tabs, favourites, saved views and
   preferences.
+- **In the app's data folder, if you sync on your home network:** the pairings, and on the hub
+  an encrypted copy of the vault's files that the paired computers sync with.
+- **Locked notes** are stored encrypted in your vault. Copies of a note made before you locked
+  it (history, backups, a sync service, your computer's search index) can still hold its text.
 - **Where you choose:** backups, exports and published folders. Only `.duabackup` backups are
   encrypted.
 
