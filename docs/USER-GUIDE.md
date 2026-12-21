@@ -633,7 +633,8 @@ text you typed, there is nothing of yours left to undo there.
   directory's link (`https://…/index.json#key=…`) and press **Add directory**. Duacerbo asks once,
   naming the server, then lists its plugins with **Install in this vault**, or **Update from …**
   when an older version is in the vault. **Refresh** fetches the list again; **Remove directory**
-  forgets it, and plugins you installed stay.
+  forgets it, and plugins you installed stay. Duacerbo's own directory has this link:
+  `https://bsalas77.github.io/duacerbo-app/plugins/index.json#key=52cd6ed9246297aef5ea2476aaea7f25599195af7436e2f84b61799a9286445e`
   - Every list is signed, and every package is checked against it before anything is written.
   - An installed or updated plugin stays off until you enable it.
   - A list that has expired can't be installed from until its owner signs it again.
