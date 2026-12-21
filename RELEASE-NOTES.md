@@ -1,5 +1,33 @@
 # Release notes
 
+## 0.13.0
+
+Two additions and a sync fix. The downloads are the same kinds as 0.12.1: Linux x86_64 (DEB and
+RPM), Windows x64 (not code-signed yet), an experimental build for macOS on Apple silicon, and
+the Docker image (amd64 and arm64).
+
+- **Sync on your home network, with no server or account.** Make one computer the hub for a
+  vault (Settings & safety, Sync on your home network), then pair your other computers with it
+  once, using an invite the hub makes. Connections are encrypted, only paired computers can
+  connect, and nothing leaves your network. The hub syncs while Duacerbo is open on it with that
+  vault. A computer removed from the hub is told so, and a sync that fails says why in the panel.
+- **Locked notes.** Lock a note with a password (Ctrl+K, Lock this note) and it is kept
+  encrypted in your vault (AES-256-GCM, with a key made from the password by PBKDF2-SHA256,
+  600,000 rounds). It opens only with the password, in an editor of its own, and is never
+  searched, saved as a draft or in note history, sent to AI or given to plugins. Locking can
+  also remove the note's saved history. It locks itself again after 9 minutes unused, saving
+  what you typed. Nobody can recover a lost password. Copies made before you locked it (backups,
+  a sync service, your computer's search index) can still hold the old text.
+- **Sync fix:** a computer reading back its own upload no longer makes a conflict copy of an
+  edit made right after, or brings back a note it had just removed.
+
+**Files:** `Duacerbo_0.13.0_amd64.deb`, `Duacerbo-0.13.0-1.x86_64.rpm`,
+`Duacerbo-Setup-0.13.0-unsigned.exe`, `Duacerbo_0.13.0_aarch64.dmg`, `duacerbo-0.13.0.cdx.json`
+(software bill of materials), `duacerbo-0.13.0-amd64.tar` and `duacerbo-0.13.0-arm64.tar` (Docker
+images) with their bills of materials and signatures, `SHA256SUMS` and `SHA256SUMS-docker` with
+their signatures, and the public keys. How to check them: [Linux](INSTALL.md),
+[Windows](INSTALL-WINDOWS.md), [macOS](INSTALL-MACOS.md), [Docker](INSTALL-DOCKER.md).
+
 ## 0.12.1: first public beta
 
 The first public build of Duacerbo: Linux x86_64 (DEB and RPM) and Windows x64, an experimental

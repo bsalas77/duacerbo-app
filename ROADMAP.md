@@ -1,6 +1,6 @@
 # What's next for Duacerbo
 
-Duacerbo 0.12.1 is feature-complete for its first release. The ideas below are being
+Duacerbo 0.13.0 adds sync on your home network and locked notes. The ideas below are being
 considered for later releases. They are **not promises**: what you tell us decides which
 come first, and some may never be built.
 
@@ -61,9 +61,9 @@ Your feedback decides what is built next. We'd especially like to hear:
 
 How to send it:
 
-- Open an issue in [Issues](https://github.com/bsalas77/duacerbo-app/issues) (see
+- **Testers of the private beta:** reply through the channel you received Duacerbo from.
+- **Once Duacerbo is public:** open an issue in the project's issue tracker (see
   [SUPPORT.md](SUPPORT.md)).
-- If you received Duacerbo directly from us, you can also reply through that channel.
 
 Please don't send your notes or other private files. If something went wrong, describe the
 steps or use made-up example notes, and leave out names, passwords and personal details.

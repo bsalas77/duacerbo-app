@@ -1,12 +1,12 @@
 # Duacerbo in a web browser, from the released image. See INSTALL-DOCKER.md.
-#   docker load -i duacerbo-0.12.1-amd64.tar      (arm64 computers: the -arm64 file)
+#   docker load -i duacerbo-0.13.0-amd64.tar      (arm64 computers: the -arm64 file)
 #   mkdir -p notes && docker compose up -d
 #   docker compose logs duacerbo        (the first start shows a password, once)
 # then open http://localhost:8080 on this computer.
 services:
   duacerbo:
-    # arm64 computers: DUACERBO_IMAGE=duacerbo:0.12.1-arm64 docker compose up -d
-    image: "${DUACERBO_IMAGE:-duacerbo:0.12.1-amd64}"
+    # arm64 computers: DUACERBO_IMAGE=duacerbo:0.13.0-arm64 docker compose up -d
+    image: "${DUACERBO_IMAGE:-duacerbo:0.13.0-amd64}"
     pull_policy: never
     # The notes folder below must be writable by this user. To use your own user instead:
     #   DUACERBO_USER="$(id -u):$(id -g)" docker compose up -d

@@ -1,6 +1,6 @@
 # Installing Duacerbo on macOS (experimental)
 
-`Duacerbo_0.12.1_aarch64.dmg` is for Macs with Apple silicon (M1 or later).
+`Duacerbo_0.13.0_aarch64.dmg` is for Macs with Apple silicon (M1 or later).
 
 > **Experimental, downloadable now, not signed yet.** It isn't signed or notarized by Apple, so
 > macOS blocks it until you allow it (step 2).

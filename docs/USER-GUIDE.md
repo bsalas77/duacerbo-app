@@ -8,7 +8,7 @@ the built-in editor, search, tasks, history, and snapshot backups.
 ## Install and open
 
 On Ubuntu or Debian, open the `.deb` with your desktop's package installer if
-available. Otherwise run `sudo apt install ./Duacerbo_0.12.1_amd64.deb`
+available. Otherwise run `sudo apt install ./Duacerbo_0.13.0_amd64.deb`
 in the directory containing the downloaded file. APT resolves GTK/WebKit system
 dependencies; the first installation can need Internet access and administrator
 permission. No private repository or hosted Duacerbo service is required.
@@ -18,7 +18,7 @@ Open **Duacerbo** from the application menu. Choose a user-owned folder outside
 of your existing Markdown workspace. Review starter files before copying them.
 Your ordinary Markdown files remain the authoritative data.
 
-On Fedora, run `sudo dnf install ./Duacerbo-0.12.1-1.x86_64.rpm`. This release
+On Fedora, run `sudo dnf install ./Duacerbo-0.13.0-1.x86_64.rpm`. This release
 was tested on Ubuntu 24.04 and 26.04, Debian 13 and Fedora 44 (x86_64).
 
 ## Protect your work
@@ -28,6 +28,17 @@ was tested on Ubuntu 24.04 and 26.04, Debian 13 and Fedora 44 (x86_64).
 - Choose a separate backup destination. Verify a restore into a new empty folder
   before relying on backups. Local history is not a substitute for backups.
 - Do not use a shared/cloud folder as the only copy while cloud-race testing is open.
+- **Lock a note with a password.** Open the note, save it, then Ctrl+K, "Lock this note". Choose a
+  password (at least 8 characters) and keep it safe: nobody, including Duacerbo, can open the
+  note without it. The note becomes one encrypted file, `<name>.dlock`, in the same folder, and
+  the plain file is removed (not put in the trash). Tick "Also remove this note's saved history"
+  so no earlier version stays readable in note history. Locked notes are listed under Locked
+  notes; Open asks for the password and shows the note, formatted as usual, in an editor of its own. It is not searched,
+  linked, sent to AI or plugins, and closes itself after 9 minutes without use (saving what you
+  typed). "Remove lock" turns it back into a plain note. A `.dlock` file syncs and backs up
+  like any other file; backups made before you locked the note still have the plain text, and so can other
+  programs that saw the plain file: your computer's file search index, a cloud folder's version
+  history or another sync app. Lock a note before you write anything secret in it where you can.
 - In a synced folder, let syncing finish before you switch devices. "Review sync conflicts"
   (Ctrl+K) lists copies that sync tools left, by their names, shows what differs, and lets you
   keep the note or use the copy. Copies it doesn't recognise by name aren't listed. Nothing is
@@ -340,6 +351,20 @@ explicit opt-ins. AI edits require review; the MCP adapter is read-only.
     copy. Connect with the server's address, a device token and your sync passphrase.
   - Use the same passphrase on every computer; nobody can recover it.
   - Notes changed on two computers keep both versions (Review sync conflicts).
+- **Sync on your home network, with no server:** Settings & safety, Sync on your home network.
+  - On one computer, open the vault and choose **Make this computer the hub**. On it, choose
+    **Invite a computer** and copy the invite. It works once, for ten minutes.
+  - On the other computer, open the same vault folder (or an empty one), paste the invite and
+    choose **Pair and sync**. It then syncs every 2 minutes, or with **Sync now**.
+  - The hub has to have Duacerbo open with that vault. Members that changed notes while it was
+    off catch up the next time both are on.
+  - Connections are encrypted, and only paired computers can connect. Nothing leaves your
+    network. Windows or your firewall may ask whether Duacerbo can accept connections on the
+    hub (TCP port 47731, and UDP port 47732 so members can find it when its address changes).
+  - Conflicts and removals work as with a server. The hub lists the paired computers and can
+    remove any of them; **Unpair** on a member, or **Stop being the hub**, leaves every note
+    as it is.
+  - A vault syncs one way only: with a server, or on the home network.
 - **In a web browser:** `duacerbo serve --vault <notes folder> --data <data folder>` runs the
   same app as a web app at http://localhost:8080, behind a password. Docker image, compose file
   and HTTPS set-up: `packaging/docker/README.md`. Folder choosers, note windows, calendars,

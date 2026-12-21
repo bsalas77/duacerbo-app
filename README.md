@@ -6,7 +6,7 @@ computer unless you ask it to.
 
 *Duacerbo* is Esperanto for "second brain" (*dua cerbo*).
 
-> **Public beta.** Duacerbo 0.12 is the first public build. It is careful with your files, but it
+> **Public beta.** Duacerbo 0.13 is the second public build. It is careful with your files, but it
 > is new: keep an independent backup of your notes, and report anything odd.
 
 ## What it does
@@ -29,13 +29,15 @@ computer unless you ask it to.
   from OneNote).
 - **Keeping work safe:** every save is verified, unsaved work is kept as a protected draft, and
   there's local history, recoverable trash, plain or encrypted snapshot backups, and a review
-  for copies that sync tools leave behind.
+  for copies that sync tools leave behind. A note can be locked with a password, encrypted in
+  your vault.
 - **Pages for each kind of work:** Documents, Daily note, Tasks, Calendar (with reminders from your
   Outlook or Google calendar), Tables and Sheets (with CSV import), Diagrams and Mind maps, from
   the left bar.
 - **Working together and across computers:** comments on notes; live editing with people on
-  your network, encrypted end to end; and sync between your computers through your own Duacerbo
-  server, encrypted end to end, or through a sync tool you already use.
+  your network, encrypted end to end; and sync between your computers on your home network with
+  no server at all, through your own Duacerbo server, encrypted end to end, or through a sync
+  tool you already use.
 - **In a web browser:** run Duacerbo on your own server or Raspberry Pi with Docker, and use
   it from a browser, with a password and HTTPS.
 - **Publishing:** turn selected notes into a static website in a folder, update it in place, and
@@ -45,15 +47,15 @@ computer unless you ask it to.
 
 ## Download
 
-Duacerbo 0.12.1 is on the [releases page](https://github.com/bsalas77/duacerbo-app/releases):
+Duacerbo 0.13.0 is on the [releases page](https://github.com/bsalas77/duacerbo-app/releases):
 
 | File | For | Status |
 | --- | --- | --- |
-| `Duacerbo_0.12.1_amd64.deb` | Ubuntu 24.04 or later, Debian 13 (x86_64) | Tested |
-| `Duacerbo-0.12.1-1.x86_64.rpm` | Fedora 44 (x86_64) | Tested; the RPM is signed |
-| `Duacerbo-Setup-0.12.1-unsigned.exe` | Windows 10 and 11 (x64) | **Downloadable now, not code-signed yet.** Tested; Windows warns before it runs |
-| `Duacerbo_0.12.1_aarch64.dmg` | macOS on Apple silicon | **Experimental, downloadable now, not signed yet.** Built and tested automatically, never run on a real Mac; macOS warns before it runs |
-| `duacerbo-0.12.1-amd64.tar`, `duacerbo-0.12.1-arm64.tar` | Docker on Linux, Windows or macOS (amd64 or arm64, such as a Raspberry Pi 4 or 5) | Tested; the web app and sync server. Signed with cosign |
+| `Duacerbo_0.13.0_amd64.deb` | Ubuntu 24.04 or later, Debian 13 (x86_64) | Tested |
+| `Duacerbo-0.13.0-1.x86_64.rpm` | Fedora 44 (x86_64) | Tested; the RPM is signed |
+| `Duacerbo-Setup-0.13.0-unsigned.exe` | Windows 10 and 11 (x64) | **Downloadable now, not code-signed yet.** Tested; Windows warns before it runs |
+| `Duacerbo_0.13.0_aarch64.dmg` | macOS on Apple silicon | **Experimental, downloadable now, not signed yet.** Built and tested automatically, never run on a real Mac; macOS warns before it runs |
+| `duacerbo-0.13.0-amd64.tar`, `duacerbo-0.13.0-arm64.tar` | Docker on Linux, Windows or macOS (amd64 or arm64, such as a Raspberry Pi 4 or 5) | Tested; the web app and sync server. Signed with cosign |
 
 Every app file is listed in `SHA256SUMS`, and every Docker file in `SHA256SUMS-docker`; both
 are signed with the Duacerbo release key. To check and install, see [Linux](INSTALL.md),
