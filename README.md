@@ -43,7 +43,7 @@ computer unless you ask it to.
 - **Publishing:** turn selected notes into a static website in a folder, update it in place, and
   commit and push it with your own Git sign-in.
 - **Plugins:** small sandboxed scripts with no network access and only the permissions you
-  approve.
+  approve, built in or from a signed plugin directory.
 
 ## Download
 
@@ -60,6 +60,20 @@ Duacerbo 0.13.0 is on the [releases page](https://github.com/bsalas77/duacerbo-a
 Every app file is listed in `SHA256SUMS`, and every Docker file in `SHA256SUMS-docker`; both
 are signed with the Duacerbo release key. To check and install, see [Linux](INSTALL.md),
 [Windows](INSTALL-WINDOWS.md), [macOS](INSTALL-MACOS.md) or [Docker](INSTALL-DOCKER.md).
+
+## Plugins
+
+Duacerbo's own plugins are built in, and also listed in a signed directory, so updates can
+arrive between app releases. In Duacerbo, open **Settings & safety → Plugins → Plugin
+directories**, paste this link and press **Add directory**:
+
+```
+https://bsalas77.github.io/duacerbo-app/plugins/index.json#key=52cd6ed9246297aef5ea2476aaea7f25599195af7436e2f84b61799a9286445e
+```
+
+The [directory page](https://bsalas77.github.io/duacerbo-app/plugins/) lists the plugins and
+what each may do. Every list is signed; Duacerbo checks the signature against the key at the end
+of the link, and each plugin stays off until you review and enable it.
 
 ## Your data
 
