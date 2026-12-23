@@ -4,7 +4,7 @@
 desktop app, in your browser. Your notes stay ordinary Markdown files in a folder you mount. It
 can also be the server that keeps your desktop computers' vaults in step, end-to-end encrypted.
 
-The image is Debian 13 with the Duacerbo 0.13.0 program, for amd64 (most PCs and servers) and
+The image is Debian 13 with the Duacerbo 0.14.0 program, for amd64 (most PCs and servers) and
 arm64 (a Raspberry Pi 4 or 5 with a 64-bit system, ARM servers, Macs with Apple silicon). It
 runs as a non-root user with a read-only root filesystem.
 
@@ -12,7 +12,7 @@ runs as a non-root user with a read-only root filesystem.
 
 From the [releases page](https://github.com/bsalas77/duacerbo-app/releases), download into one
 folder:
-- the image for your computer: `duacerbo-0.13.0-amd64.tar` or `duacerbo-0.13.0-arm64.tar`;
+- the image for your computer: `duacerbo-0.14.0-amd64.tar` or `duacerbo-0.14.0-arm64.tar`;
 - `SHA256SUMS-docker` and `SHA256SUMS-docker.asc`;
 - `duacerbo-release-key.asc`;
 - optional: the image's `.tar.sig` and `duacerbo-cosign.pub` (step 2), and its `.cdx.json`,
@@ -44,7 +44,7 @@ project's cosign key (no transparency-log entry is made):
 
 ```sh
 cosign verify-blob --key duacerbo-cosign.pub --insecure-ignore-tlog \
-  --signature duacerbo-0.13.0-amd64.tar.sig duacerbo-0.13.0-amd64.tar
+  --signature duacerbo-0.14.0-amd64.tar.sig duacerbo-0.14.0-amd64.tar
 ```
 
 It must print `Verified OK`.
@@ -52,14 +52,14 @@ It must print `Verified OK`.
 ## 3. Load and start
 
 ```sh
-docker load -i duacerbo-0.13.0-amd64.tar
+docker load -i duacerbo-0.14.0-amd64.tar
 mkdir -p notes
 docker compose up -d
 docker compose logs duacerbo
 ```
 
 On arm64, load the `-arm64` file and start it with
-`DUACERBO_IMAGE=duacerbo:0.13.0-arm64 docker compose up -d`.
+`DUACERBO_IMAGE=duacerbo:0.14.0-arm64 docker compose up -d`.
 
 On the first start, the log shows a password, once:
 

@@ -8,7 +8,7 @@ the built-in editor, search, tasks, history, and snapshot backups.
 ## Install and open
 
 On Ubuntu or Debian, open the `.deb` with your desktop's package installer if
-available. Otherwise run `sudo apt install ./Duacerbo_0.13.0_amd64.deb`
+available. Otherwise run `sudo apt install ./Duacerbo_0.14.0_amd64.deb`
 in the directory containing the downloaded file. APT resolves GTK/WebKit system
 dependencies; the first installation can need Internet access and administrator
 permission. No private repository or hosted Duacerbo service is required.
@@ -18,7 +18,7 @@ Open **Duacerbo** from the application menu. Choose a user-owned folder outside
 of your existing Markdown workspace. Review starter files before copying them.
 Your ordinary Markdown files remain the authoritative data.
 
-On Fedora, run `sudo dnf install ./Duacerbo-0.13.0-1.x86_64.rpm`. This release
+On Fedora, run `sudo dnf install ./Duacerbo-0.14.0-1.x86_64.rpm`. This release
 was tested on Ubuntu 24.04 and 26.04, Debian 13 and Fedora 44 (x86_64).
 
 ## Protect your work
@@ -442,6 +442,20 @@ explicit opt-ins. AI edits require review; the MCP adapter is read-only.
   after 40 minutes. On Windows, if the microphone is refused, check Settings > Privacy &
   security > Microphone and let desktop apps use it. Some Linux systems' web views can't
   record; Duacerbo says so.
+- **Transcribe a recording:** choose **Transcribe** next to a recording in the editor, or
+  **Transcribe recordings in this note** in the command palette. The written transcript goes
+  under the recording, in paragraphs with the time each one starts, such as `(1:05)`. It is
+  made on this computer by a speech model (whisper.cpp); your recordings are never uploaded.
+  The first time, Duacerbo asks you to add a speech model in **Settings & safety → Speech to
+  text**: download one there (English or many languages; "base" is about 150 MB, "small" is
+  more accurate, about 490 MB and three times slower), or choose a whisper.cpp model file
+  (`ggml-….bin`) you already have. Each download comes from huggingface.co and is checked
+  against a fingerprint built into Duacerbo. Choose the language of your recordings there
+  too, or let it detect the language; English models always transcribe English. Long
+  recordings take a while: about a quarter of their length with "base" on a typical
+  computer. Press **Stop** (on the button, or **Stop transcribing** in the command palette)
+  to keep what is done so far. Transcription is in the desktop app only, and needs a
+  processor from about 2013 or later (AVX2) on Intel and AMD computers.
 - **Link previews:** hover over a `[[link]]` in Read view to see the linked note in a
   small card; in the editor, hold Ctrl (Cmd on a Mac) while hovering, so previews never
   pop up while you write. Links to a heading (`[[Note#Heading]]`) show that section.

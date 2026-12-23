@@ -6,7 +6,7 @@ computer unless you ask it to.
 
 *Duacerbo* is Esperanto for "second brain" (*dua cerbo*).
 
-> **Public beta.** Duacerbo 0.13 is the second public build. It is careful with your files, but it
+> **Public beta.** Duacerbo 0.14 is the third public build. It is careful with your files, but it
 > is new: keep an independent backup of your notes, and report anything odd.
 
 ## What it does
@@ -24,6 +24,8 @@ computer unless you ask it to.
   run yourself (for example Ollama).
 - **Private AI, if you want it:** improve, shorten or summarise selected text using a local model,
   or a paid provider you choose. You review every suggestion before anything changes.
+- **Speech to text:** turn a recording in a note into written text, on your own computer, with a
+  speech model you add once. Recordings are never uploaded.
 - **Bringing notes in:** a checked copy of an Obsidian vault, and importers for Notion (Markdown &
   CSV), Evernote, Google Keep, Bear, Roam, Logseq, Markdown folders, and Word files (the route
   from OneNote).
@@ -47,15 +49,15 @@ computer unless you ask it to.
 
 ## Download
 
-Duacerbo 0.13.0 is on the [releases page](https://github.com/bsalas77/duacerbo-app/releases):
+Duacerbo 0.14.0 is on the [releases page](https://github.com/bsalas77/duacerbo-app/releases):
 
 | File | For | Status |
 | --- | --- | --- |
-| `Duacerbo_0.13.0_amd64.deb` | Ubuntu 24.04 or later, Debian 13 (x86_64) | Tested |
-| `Duacerbo-0.13.0-1.x86_64.rpm` | Fedora 44 (x86_64) | Tested; the RPM is signed |
-| `Duacerbo-Setup-0.13.0-unsigned.exe` | Windows 10 and 11 (x64) | **Downloadable now, not code-signed yet.** Tested; Windows warns before it runs |
-| `Duacerbo_0.13.0_aarch64.dmg` | macOS on Apple silicon | **Experimental, downloadable now, not signed yet.** Built and tested automatically, never run on a real Mac; macOS warns before it runs |
-| `duacerbo-0.13.0-amd64.tar`, `duacerbo-0.13.0-arm64.tar` | Docker on Linux, Windows or macOS (amd64 or arm64, such as a Raspberry Pi 4 or 5) | Tested; the web app and sync server. Signed with cosign |
+| `Duacerbo_0.14.0_amd64.deb` | Ubuntu 24.04 or later, Debian 13 (x86_64) | Tested |
+| `Duacerbo-0.14.0-1.x86_64.rpm` | Fedora 44 (x86_64) | Tested; the RPM is signed |
+| `Duacerbo-Setup-0.14.0-unsigned.exe` | Windows 10 and 11 (x64) | **Downloadable now, not code-signed yet.** Tested; Windows warns before it runs |
+| `Duacerbo_0.14.0_aarch64.dmg` | macOS on Apple silicon | **Experimental, downloadable now, not signed yet.** Built and tested automatically, never run on a real Mac; macOS warns before it runs |
+| `duacerbo-0.14.0-amd64.tar`, `duacerbo-0.14.0-arm64.tar` | Docker on Linux, Windows or macOS (amd64 or arm64, such as a Raspberry Pi 4 or 5) | Tested; the web app and sync server. Signed with cosign |
 
 Every app file is listed in `SHA256SUMS`, and every Docker file in `SHA256SUMS-docker`; both
 are signed with the Duacerbo release key. To check and install, see [Linux](INSTALL.md),
@@ -100,6 +102,8 @@ of the link, and each plugin stays off until you review and enable it.
   before they run. Check them against the signed `SHA256SUMS` first. The macOS build has never
   been run on a real Mac.
 - Updates are not checked automatically yet. Watch the releases page.
+- Transcripts contain mistakes: check names and numbers. Transcription is in the desktop app only,
+  and on Intel and AMD computers needs a processor with AVX2 (from about 2013 or later).
 - Importers were checked on public sample exports, not on whole real accounts. Keep your
   original export.
 - Sync between computers works through your own Duacerbo server or your own sync tool (tested

@@ -89,6 +89,14 @@ Apache-2.0 and the Unlicense, except:
   under EPL-2.0. It ships unmodified, in object form inside `mermaid.min.js`; its source code is
   available from https://github.com/kieler/elkjs and as the npm package elkjs 0.12.2.
 
+## Speech to text (whisper.cpp)
+
+Speech to text uses whisper.cpp (https://github.com/ggml-org/whisper.cpp), MIT licence, copyright
+2023-2024 The ggml authors, compiled into the app through the whisper-rs and whisper-rs-sys
+crates (Unlicense). Its licence text is in `NOTICES.txt` with those crates. No speech model is
+bundled: a model you download in Settings comes from the whisper.cpp project's models on
+huggingface.co, converted from OpenAI's Whisper models (MIT).
+
 ## Rust standard library
 
 The application binary includes the Rust standard library, available under the MIT licence
