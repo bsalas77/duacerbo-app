@@ -1,6 +1,6 @@
 # What's next for Duacerbo
 
-Duacerbo 0.13.0 adds sync on your home network and locked notes. The ideas below are being
+Duacerbo 0.14.0 adds speech to text for recordings. The ideas below are being
 considered for later releases. They are **not promises**: what you tell us decides which
 come first, and some may never be built.
 
@@ -13,8 +13,6 @@ come first, and some may never be built.
   answer as a live list in a note.
 - **Day planner and timeline.** Drag tasks into time blocks on your daily note and see
   them in Calendar.
-- **Meeting notes with transcription.** Record a meeting and get a written transcript in
-  the note, made on your own computer by a local speech model. Nothing is uploaded.
 - **Quick capture.** A keyboard shortcut that works anywhere on your computer and drops a
   line or a screenshot into today's note, without switching windows.
 - **Reminders when Duacerbo is closed.** Desktop notifications for tasks that are due, from

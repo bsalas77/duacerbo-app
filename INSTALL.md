@@ -1,13 +1,13 @@
 # Installing Duacerbo on Linux
 
-Duacerbo 0.13.0 is built for Linux x86_64. It was tested on Ubuntu 24.04 and 26.04, Debian 13 and
+Duacerbo 0.14.0 is built for Linux x86_64. It was tested on Ubuntu 24.04 and 26.04, Debian 13 and
 Fedora 44.
 
 ## 1. Download
 
 From the [releases page](https://github.com/bsalas77/duacerbo-app/releases), download into one folder:
-- the package for your system: `Duacerbo_0.13.0_amd64.deb` (Ubuntu, Debian) or
-  `Duacerbo-0.13.0-1.x86_64.rpm` (Fedora);
+- the package for your system: `Duacerbo_0.14.0_amd64.deb` (Ubuntu, Debian) or
+  `Duacerbo-0.14.0-1.x86_64.rpm` (Fedora);
 - `SHA256SUMS` and `SHA256SUMS.asc`;
 - `duacerbo-release-key.asc`, the public signing key.
 
@@ -43,7 +43,7 @@ fails.
 
 ```sh
 sudo rpm --import duacerbo-release-key.asc
-rpm --checksig Duacerbo-0.13.0-1.x86_64.rpm
+rpm --checksig Duacerbo-0.14.0-1.x86_64.rpm
 ```
 
 It must print `digests signatures OK`.
@@ -53,13 +53,13 @@ It must print `digests signatures OK`.
 **Ubuntu or Debian:**
 
 ```sh
-sudo apt install ./Duacerbo_0.13.0_amd64.deb
+sudo apt install ./Duacerbo_0.14.0_amd64.deb
 ```
 
 **Fedora:**
 
 ```sh
-sudo dnf install ./Duacerbo-0.13.0-1.x86_64.rpm
+sudo dnf install ./Duacerbo-0.14.0-1.x86_64.rpm
 ```
 
 The package installs `/usr/bin/duacerbo`, a menu entry, an icon, the user guide and the

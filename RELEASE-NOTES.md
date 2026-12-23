@@ -1,5 +1,32 @@
 # Release notes
 
+## 0.14.0
+
+Speech to text for recordings. The downloads are the same kinds as 0.13.0: Linux x86_64 (DEB and
+RPM), Windows x64 (not code-signed yet), an experimental build for macOS on Apple silicon, and
+the Docker image (amd64 and arm64).
+
+- **Speech to text.** Choose Transcribe next to a recording in a note (or Ctrl+K, Transcribe
+  recordings in this note). The words go under the recording, in paragraphs with the time each
+  one starts. It runs on your computer with whisper.cpp; recordings are never uploaded.
+  - The first time, add a speech model in Settings & safety, Speech to text: download one there
+    (about 150 or 490 MB, from huggingface.co, checked against a fingerprint built into
+    Duacerbo), or choose a model file you already have. Nothing is downloaded until you say so.
+  - Choose the language of your recordings, or let it be detected. Long recordings take a while;
+    Stop keeps what is done so far. Transcripts contain mistakes: check names and numbers.
+  - Desktop app only. On Intel and AMD computers it needs a processor with AVX2 (from about 2013
+    or later); on an older one the rest of Duacerbo works as before.
+- **Editor fix:** an escaped character in ordinary text, such as `\$`, is no longer coloured
+  like code.
+- **Privacy page:** now covers speech model downloads and where models are kept.
+
+**Files:** `Duacerbo_0.14.0_amd64.deb`, `Duacerbo-0.14.0-1.x86_64.rpm`,
+`Duacerbo-Setup-0.14.0-unsigned.exe`, `Duacerbo_0.14.0_aarch64.dmg`, `duacerbo-0.14.0.cdx.json`
+(software bill of materials), `duacerbo-0.14.0-amd64.tar` and `duacerbo-0.14.0-arm64.tar` (Docker
+images) with their bills of materials and signatures, `SHA256SUMS` and `SHA256SUMS-docker` with
+their signatures, and the public keys. How to check them: [Linux](INSTALL.md),
+[Windows](INSTALL-WINDOWS.md), [macOS](INSTALL-MACOS.md), [Docker](INSTALL-DOCKER.md).
+
 ## 0.13.0
 
 Two additions and a sync fix. The downloads are the same kinds as 0.12.1: Linux x86_64 (DEB and

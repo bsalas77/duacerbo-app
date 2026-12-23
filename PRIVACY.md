@@ -39,6 +39,11 @@ The app connects to the network only in these cases, and each one asks you first
   looking for it there (UDP port 47732). Only computers you paired with an invite can sync, and
   every connection is encrypted. Your other computers connect only to the hub. Nothing goes to
   the internet or through a server.
+- **Speech models, if you download one:** speech to text runs on your computer and never uploads
+  a recording. It needs a speech model: when you choose one to download and agree, the app gets
+  it from huggingface.co (and that site's own download servers, under hf.co), and keeps it only
+  if it matches a fingerprint built into Duacerbo. Those servers see your IP address. You can use
+  a model file you already have instead.
 - **Links you open:** handed to your browser after you confirm.
 - **Update checks:** not used in this version; none are made.
 
@@ -63,6 +68,8 @@ directories and live editing are not available in the web app.
   preferences.
 - **In the app's data folder, if you sync on your home network:** the pairings, and on the hub
   an encrypted copy of the vault's files that the paired computers sync with.
+- **In the app's data folder, if you use speech to text:** the speech models you added. A
+  transcript is ordinary text in your note.
 - **Locked notes** are stored encrypted in your vault. Copies of a note made before you locked
   it (history, backups, a sync service, your computer's search index) can still hold its text.
 - **Where you choose:** backups, exports and published folders. Only `.duabackup` backups are
