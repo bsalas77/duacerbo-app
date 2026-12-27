@@ -49,15 +49,15 @@ computer unless you ask it to.
 
 ## Download
 
-Duacerbo 0.14.0 is on the [releases page](https://github.com/bsalas77/duacerbo-app/releases):
+Duacerbo 0.14.1 is on the [releases page](https://github.com/bsalas77/duacerbo-app/releases):
 
 | File | For | Status |
 | --- | --- | --- |
-| `Duacerbo_0.14.0_amd64.deb` | Ubuntu 24.04 or later, Debian 13 (x86_64) | Tested |
-| `Duacerbo-0.14.0-1.x86_64.rpm` | Fedora 44 (x86_64) | Tested; the RPM is signed |
-| `Duacerbo-Setup-0.14.0-unsigned.exe` | Windows 10 and 11 (x64) | **Downloadable now, not code-signed yet.** Tested; Windows warns before it runs |
-| `Duacerbo_0.14.0_aarch64.dmg` | macOS on Apple silicon | **Experimental, downloadable now, not signed yet.** Built and tested automatically, never run on a real Mac; macOS warns before it runs |
-| `duacerbo-0.14.0-amd64.tar`, `duacerbo-0.14.0-arm64.tar` | Docker on Linux, Windows or macOS (amd64 or arm64, such as a Raspberry Pi 4 or 5) | Tested; the web app and sync server. Signed with cosign |
+| `Duacerbo_0.14.1_amd64.deb` | Ubuntu 24.04 or later, Debian 13 (x86_64) | Tested |
+| `Duacerbo-0.14.1-1.x86_64.rpm` | Fedora 44 (x86_64) | Tested; the RPM is signed |
+| `Duacerbo-Setup-0.14.1-unsigned.exe` | Windows 10 and 11 (x64) | **Downloadable now, not code-signed yet.** Tested; Windows warns before it runs |
+| `Duacerbo_0.14.1_aarch64.dmg` | macOS on Apple silicon | **Experimental, downloadable now, not signed yet.** Built and tested automatically, never run on a real Mac; macOS warns before it runs |
+| `duacerbo-0.14.1-amd64.tar`, `duacerbo-0.14.1-arm64.tar` | Docker on Linux, Windows or macOS (amd64 or arm64, such as a Raspberry Pi 4 or 5) | Tested; the web app and sync server. Signed with cosign |
 
 Every app file is listed in `SHA256SUMS`, and every Docker file in `SHA256SUMS-docker`; both
 are signed with the Duacerbo release key. To check and install, see [Linux](INSTALL.md),

@@ -1,5 +1,25 @@
 # Release notes
 
+## 0.14.1
+
+A security update for the Docker image. The downloads are the same kinds as 0.14.0: Linux x86_64
+(DEB and RPM), Windows x64 (not code-signed yet), an experimental build for macOS on Apple
+silicon, and the Docker image (amd64 and arm64).
+
+- **Docker image:** it no longer contains the WebKitGTK browser engine, the libraries it brings
+  (such as libsoup and GStreamer) or some unused system packages (such as libxml2). The web app
+  never used them. Known issues reported by the Trivy scanner fall from 777 to 461, and all 5
+  critical ones are gone. **If you use the Docker image, update.** Your notes, password and
+  settings are kept.
+- The desktop app works as before; there is no need to hurry to update it.
+
+**Files:** `Duacerbo_0.14.1_amd64.deb`, `Duacerbo-0.14.1-1.x86_64.rpm`,
+`Duacerbo-Setup-0.14.1-unsigned.exe`, `Duacerbo_0.14.1_aarch64.dmg`, `duacerbo-0.14.1.cdx.json`
+(software bill of materials), `duacerbo-0.14.1-amd64.tar` and `duacerbo-0.14.1-arm64.tar` (Docker
+images) with their bills of materials and signatures, `SHA256SUMS` and `SHA256SUMS-docker` with
+their signatures, and the public keys. How to check them: [Linux](INSTALL.md),
+[Windows](INSTALL-WINDOWS.md), [macOS](INSTALL-MACOS.md), [Docker](INSTALL-DOCKER.md).
+
 ## 0.14.0
 
 Speech to text for recordings. The downloads are the same kinds as 0.13.0: Linux x86_64 (DEB and
