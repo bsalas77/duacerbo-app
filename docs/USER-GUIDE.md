@@ -8,7 +8,7 @@ the built-in editor, search, tasks, history, and snapshot backups.
 ## Install and open
 
 On Ubuntu or Debian, open the `.deb` with your desktop's package installer if
-available. Otherwise run `sudo apt install ./Duacerbo_0.14.0_amd64.deb`
+available. Otherwise run `sudo apt install ./Duacerbo_0.14.1_amd64.deb`
 in the directory containing the downloaded file. APT resolves GTK/WebKit system
 dependencies; the first installation can need Internet access and administrator
 permission. No private repository or hosted Duacerbo service is required.
@@ -18,7 +18,7 @@ Open **Duacerbo** from the application menu. Choose a user-owned folder outside
 of your existing Markdown workspace. Review starter files before copying them.
 Your ordinary Markdown files remain the authoritative data.
 
-On Fedora, run `sudo dnf install ./Duacerbo-0.14.0-1.x86_64.rpm`. This release
+On Fedora, run `sudo dnf install ./Duacerbo-0.14.1-1.x86_64.rpm`. This release
 was tested on Ubuntu 24.04 and 26.04, Debian 13 and Fedora 44 (x86_64).
 
 ## Protect your work
